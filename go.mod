@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/sergeymakinen/go-ico v1.0.0
 	github.com/tc-hib/winres v0.3.1
-	github.com/wailsapp/wails/v2 v2.17.3
+	github.com/wailsapp/wails/v2 v2.17.4
 	modernc.org/sqlite v1.64.0
 )
 
